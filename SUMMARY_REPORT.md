@@ -1,2 +1,2 @@
 # Soil Health AI System — Summary Report
-Generated automatically by soil_health_ai.py
+Full analytics for the soil degradation problem.
