@@ -1,0 +1,2 @@
+region,month,date,nitrogen,phosphorus,potassium,moisture_levels,pesticide_use,fertilizer_use,crop_rotation_index,biodiversity_score,soil_health_score,biological_activity_index,anomaly_flag,anomaly_score,sudden_degradation
+Region_A,1,2021-01-01,50.35,46.87,153.03,52.62,1.296,87.37,0.299,70.42,58.39,63.27,1,-0.4478813659046471,Normal
